@@ -1,0 +1,25 @@
+body {
+    background-color: darkgreen;
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    color: Black;
+}button {
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    font-size: 18px;
+}nav {
+    background-color: black;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin-right: 20px;
+    text-decoration: none;
+    font-size: 18px;
+}
